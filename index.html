@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro PDF to JPG Converter</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="animated-slideshow">
+    <div class="slide"></div>
+    <div class="slide"></div>
+    <div class="slide"></div>
+</div>
+
+<div class="content">
+    <h1>PDF to JPG Converter</h1>
+</div>
+    <!-- <div class="slideshow-bg"> -->
+    
+
+
+    <div class="main-container">
+        <h1>PDF to JPG Converter</h1>
+        <p>Convert long PDFs to high-quality images locally.</p>
+
+        <div class="upload-section">
+            <input type="file" id="pdf-input" accept="application/pdf">
+            <label for="pdf-input" class="custom-file-upload">Choose PDF File</label>
+            <span id="file-name">No file selected</span>
+        </div>
+
+        <div class="controls">
+            <button id="convert-btn">Start Conversion</button>
+            <button id="clear-btn" class="secondary">Clear All</button>
+        </div>
+
+        <div id="progress-bar-container" style="display: none;">
+            <div id="progress-bar">0%</div>
+        </div>
+
+        <div id="status"></div>
+        <div id="output-gallery" class="gallery"></div>
+    </div>
+    
+      <!-- </div> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="./pdf.js"></script>
+</body>
+</html>
